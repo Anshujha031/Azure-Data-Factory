@@ -1,0 +1,11 @@
+CustomerID,Name,Email,Country,PurchaseAmount,PurchaseDate
+101,Arjun Mehta,arjun.mehta@example.com,India,2500,2025-01-15
+102,Sophia Lee,sophia.lee@example.com,USA,1800,2025-02-10
+103,Liam Smith,liam.smith@example.com,UK,3200,2025-03-05
+104,Olivia Chen,olivia.chen@example.com,China,1500,2025-03-18
+105,Rajesh Kumar,rajesh.kumar@example.com,India,2700,2025-04-02
+106,Emma Garcia,emma.garcia@example.com,Spain,2100,2025-04-20
+107,Noah Johnson,noah.johnson@example.com,Canada,3000,2025-05-01
+108,Ava Brown,ava.brown@example.com,Australia,1900,2025-05-12
+109,Ethan Wilson,ethan.wilson@example.com,Germany,2800,2025-06-07
+110,Mia Davis,mia.davis@example.com,France,2300,2025-06-15
